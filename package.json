@@ -10,7 +10,7 @@
     "elliptic": "^6.6.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5",
-    "vitest": "^3.2.2"
+    "vitest": "^4.1.11"
   },
   "volta": {
     "node": "22.15.1",
